@@ -2,5 +2,5 @@ local _ = require("gettext")
 return {
     fullname    = _("Memory"),
     description = _("Memory game — find matching card pairs."),
-    version     = "1.2.13",
+    version     = "1.3.0",
 }

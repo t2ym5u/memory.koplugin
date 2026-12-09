@@ -204,6 +204,14 @@ end
 -- New game
 -- ---------------------------------------------------------------------------
 
+-- Records (game-common's puzzle_stats.lua): one-player grids cleared, per
+-- grid size. No clock: counts only.
+function MemoryScreen:solveRecord()
+    local b = self.board
+    if b.status ~= "won" or (b.players or 1) ~= 1 then return nil end
+    return { size = T("%1\xC3\x97%2", b.cols, b.rows) }
+end
+
 function MemoryScreen:isRoundOver()
     return self.board.status == "won"
 end
